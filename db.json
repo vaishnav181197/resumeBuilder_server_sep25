@@ -1,0 +1,34 @@
+{
+  "resumes": [
+    {
+      "id": "4828",
+      "firstname": "Manu",
+      "lastname": "Krishna",
+      "location": "calicut",
+      "email": "manu@gmail.com",
+      "phone": 987654321,
+      "github": "http://github.com/manu",
+      "linkdin": "http://linkdin.com/manu",
+      "portfolio": "http://vcercel.com/manu",
+      "education": {
+        "course": "MSC CS",
+        "college": "College Name",
+        "unniversity": "calicut",
+        "passout": 2023
+      },
+      "job": {
+        "role": "developer intern",
+        "company": "microsoft",
+        "location": "Bangalore",
+        "duration": "6 month"
+      },
+      "skills": [
+        "REACT.JS",
+        "Express.JS",
+        "Node.JS",
+        "MongoDB"
+      ],
+      "summery": "i am a good employeee"
+    }
+  ]
+}
